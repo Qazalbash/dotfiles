@@ -57,3 +57,10 @@
 (package! package-lint)
 (package! typst-ts-mode
   :recipe (:host codeberg :repo "meow_king/typst-ts-mode"))
+
+(package! jinx)
+
+(package! catppuccin-theme)
+(package! spacious-padding)
+(package! rainbow-delimiters)
+(package! org-fragtog)
